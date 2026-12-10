@@ -1,6 +1,6 @@
 <h1 align="center">Ilya Krivoshein aka @CommanderCRM & @cmdrcrm</h1>
 
-<h4 align="center">DevOps\Build&Release Engineer</h4>
+<h4 align="center">AI Engineer</h4>
 
 <p align="center">
      <a align="center" href="https://t.me/cmdrcrm">
